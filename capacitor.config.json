@@ -1,0 +1,9 @@
+{
+  "appId": "cz.ticktrack.app",
+  "appName": "TickTrack",
+  "webDir": "www",
+  "ios": { "contentInset": "never", "backgroundColor": "#f3f4f0" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#123d2b" }
+  }
+}

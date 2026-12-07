@@ -1,0 +1,21 @@
+{
+  "name": "ticktrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TickTrack – záznam klíšťat s připomenutím po 1, 3 a 6 týdnech",
+  "scripts": {
+    "sync": "cap sync ios",
+    "open": "cap open ios",
+    "icons": "capacitor-assets generate --ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/ios": "^9.1.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/preferences": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@capacitor/assets": "^3.0.5"
+  }
+}
